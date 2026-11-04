@@ -64,24 +64,57 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ProspectAPIs provides a funding signals and prospect research API that lets developers search for funding rounds at $0.02 per record after a free tier of 100 records per month. Users can receive new round notifications via webhooks and obtain cited research briefs on companies for $0.15 each. The service targets investors, analysts, and businesses seeking up‑to‑date financing information, offering both a searchable database and automated alerts. It aims to streamline due‑diligence and market intelligence workflows through a simple RESTful interface.
+ProspectAPIs provides a funding signals and prospect research API that lets developers search for funding rounds at $0.02 per record after a free tier of 100 records per month. Users can receive new round notifications via webhooks and obtain cited research briefs on companies for $0.15 each. The service targets investors, analysts, and businesses seeking up‑to‑date financing information, offering both a searchable database and automated alerts. It aims to streamline due‑diligence and market intelligence workflows through a simple RESTful interface. ProspectAPIs also offers comprehensive documentation, SDKs in multiple languages, and a developer portal for easy integration.
 
-**Areas:** Company · Funding · Research · Data
+**Areas:** Funding · Research · Data · Funding data · Prospect research · Email verification · LinkedIn data · Watchlists · MCP · API
 
 ## ProspectAPIs on APIs.io
 
 Everything profiled for ProspectAPIs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prospectapis/](https://apis.io/providers/prospectapis/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (18)
 
-- [ProspectAPIs Health API](https://apis.io/apis/prospectapis/prospectapis-health-api/) — The Health API from ProspectAPIs — 1 operation(s) for health.
 - [ProspectAPIs Pricing API](https://apis.io/apis/prospectapis/prospectapis-pricing-api/) — The Pricing API from ProspectAPIs — 1 operation(s) for pricing.
-- [ProspectAPIs ProspectAPIs API](https://apis.io/apis/prospectapis/prospectapis-prospectapis-api-api/) — The ProspectAPIs API API from ProspectAPIs — 2 operation(s) for prospectapis api.
 - [ProspectAPIs Watchlists API](https://apis.io/apis/prospectapis/prospectapis-watchlists-api/) — The Watchlists API from ProspectAPIs — 3 operation(s) for watchlists.
+- [ProspectAPIs Account API](https://apis.io/apis/prospectapis/prospectapis-account-api/) — Your balance, feedback and the API version.
+- [ProspectAPIs Account insights API](https://apis.io/apis/prospectapis/prospectapis-account-insights-api/) — Reads about your own connected account and the people you act on: skills, profile views, social selling index and post insights.
+- [ProspectAPIs Ads API](https://apis.io/apis/prospectapis/prospectapis-ads-api/) — A company's live ads on the public Meta, Google, LinkedIn and TikTok ad libraries, keyed on its domain.
+- [ProspectAPIs Companies API](https://apis.io/apis/prospectapis/prospectapis-companies-api/) — Cited company profiles, one record per domain, built from public sources with a source on every field.
+- [ProspectAPIs Connected account API](https://apis.io/apis/prospectapis/prospectapis-connected-account-api/) — Connect your own account once, then the people writes and the page-followers read act on it. Free: connecting, checking and disconnecting cost nothing.
+- [ProspectAPIs Email verification API](https://apis.io/apis/prospectapis/prospectapis-email-verification-api/) — Check email addresses for deliverability before you send.
+- [ProspectAPIs Events API](https://apis.io/apis/prospectapis/prospectapis-events-api/) — Event discovery: public Luma and Partiful events by city, in one record shape, read without an account.
+- [ProspectAPIs Funding API](https://apis.io/apis/prospectapis/prospectapis-funding-api/) — Search and read funding rounds.
+- [ProspectAPIs Health API](https://apis.io/apis/prospectapis/prospectapis-health-api/) — The Health API from ProspectAPIs — 1 operation(s) for health.
+- [ProspectAPIs Launches API](https://apis.io/apis/prospectapis/prospectapis-launches-api/) — Launch events as prospecting triggers: a company said it launched (stage post) or is about to (stage pre). Not available yet: 503 until GET /pricing reports…
+- [ProspectAPIs Messaging reads API](https://apis.io/apis/prospectapis/prospectapis-messaging-reads-api/) — Read your connected account's conversations and threads. One published price per read.
+- [ProspectAPIs Meta API](https://apis.io/apis/prospectapis/prospectapis-meta-api/) — Keyless endpoints: the price list and liveness.
+- [ProspectAPIs People reads API](https://apis.io/apis/prospectapis/prospectapis-people-reads-api/) — Live reads of people and pages: each call fetches fresh at request time. $0.012 per live read.
+- [ProspectAPIs People writes API](https://apis.io/apis/prospectapis/prospectapis-people-writes-api/) — Act on your own connected account: message, invite, follow, visit, post, react, comment, repost, quote. One published price per route.
+- [ProspectAPIs ProspectAPIs API](https://apis.io/apis/prospectapis/prospectapis-prospectapis-api-api/) — The ProspectAPIs API API from ProspectAPIs — 2 operation(s) for prospectapis api.
+- [ProspectAPIs Research API](https://apis.io/apis/prospectapis/prospectapis-research-api/) — Start and poll cited prospect research briefs.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Prospectapis Webhooks](https://apis.io/asyncapis/prospectapis/prospectapis-webhooks/)
+
+#### MCP servers (2)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [ProspectAPIs MCP Server](https://apis.io/servers/prospectapis/prospectapis-mcp-server/)
+- [prospectapis-mcp.yml](https://apis.io/servers/prospectapis/prospectapis-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Prospectapis Agentic Access](https://apis.io/agentic-access/prospectapis/prospectapis-agentic-access/)
 
 #### JSON Schema (4)
 
@@ -118,12 +151,26 @@ Published plans, tiers and prices.
 
 - [Prospectapis Plans Pricing](https://apis.io/plans/prospectapis/prospectapis-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Prospectapis Rate Limits](https://apis.io/rate-limits/prospectapis/prospectapis-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Prospectapis Finops](https://apis.io/finops/prospectapis/prospectapis-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://prospectapis.com)
 - [Documentation](https://prospectapis.com/docs)
+- [Getting started](https://prospectapis.com/faq#getting-started)
+- [API reference](https://prospectapis.com/docs/reference)
 - [Pricing](https://prospectapis.com/pricing)
 - [Sign up](https://prospectapis.com/signup)
 - [Changelog](https://prospectapis.com/changelog)
